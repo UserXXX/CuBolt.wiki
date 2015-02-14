@@ -1,0 +1,4 @@
+<h1>Code injection</h1>
+To achieve the best performance and integrate some features, CuBolt injects some code into cuwo. This results in a list of "Don't do this in your scripts", as it will break CuBolt and possibly some other scripts with it.
+* **Replace the update routine** - CuBolt needs to replace the update routine for some purposes, such as traffic minimization and client specific packets
+* **Replace cuwo.world.World.chunk_class with your own chunk class** - To make the get- and set_block methods available, CuBolt needs access to terrain generation, which is mainly achieved by replacing this class
