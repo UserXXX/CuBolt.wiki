@@ -1,1 +1,1 @@
-Welcome to the CuBolt wiki!
+This wiki is still in progess. Later on you can will find tutorials and notes regarding CuBolt here.
